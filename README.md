@@ -1,26 +1,11 @@
-# FIAP - Faculdade de Informática e Administração Paulista
- 
-<p align="center">
-<a href="https://www.fiap.com.br/"><img src="assets/logo-fiap.png" alt="FIAP" border="0" width=40% height=40%></a>
-</p>
-<br>
+# CardioIA: curadoria e governança de dados cardiológicos
 
-# CardioIA — Fase 1: Batimentos de Dados
+**Levantamento crítico de três tipos de dados para IA em cardiologia (clínicos tabulares, literatura científica e imagens de ECG), com procedência, licença, dicionário de variáveis, vieses e limitações de cada base.**
+
+![Data Governance](https://img.shields.io/badge/Data%20Governance-4B5563?style=flat-square&logo=databricks&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
+
  
-## Nome do grupo
  
-<!-- PREENCHER -->
- 
-## 👨‍🎓 Integrantes:
-- <a href="https://www.linkedin.com/in/pedrogu-moreira">Pedro Gustavo França Moreira</a>
-<!-- PREENCHER demais integrantes -->
- 
-## 👩‍🏫 Professores:
- 
-### Tutor(a)
-- <a href="">Sabrina Otoni</a>
-### Coordenador(a)
-- <a href="">Adré Godoi</a>
 ---
  
 ## 📜 Descrição
@@ -225,15 +210,17 @@ Esta fase não contém código executável. Os dados podem ser acessados da segu
 Para as fases seguintes, os pré-requisitos previstos são Python 3.10+, Pandas, NumPy, scikit-learn e ambiente Jupyter ou Google Colab.
  
 ---
- 
-## 🗃 Histórico de lançamentos
- 
-- 0.1.0 — 02/09/2026
-    - Entrega da Fase 1: coleta e documentação dos conjuntos de dados numérico, textual e visual, com análise crítica de governança e viés.
----
- 
-## 📋 Licença
- 
-<img style="width:100px;height:35px;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"> <img style="width:100px;height:35px;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg">
- 
-<a href="https://github.com/agodoi/template">MODELO GIT FIAP</a> por <a href="https://fiap.com.br">Fiap</a> está licenciado sobre <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1">Attribution 4.0 International</a>.
+
+## 🎓 Contexto acadêmico
+
+Projeto do curso de Inteligência Artificial da FIAP (CardioIA, Fase 1).
+
+Tutora: Sabrina Otoni · Coordenador: André Godoi
+
+## 👤 Autor
+
+**Pedro Gustavo França Moreira** · [LinkedIn](https://www.linkedin.com/in/pedrogu-moreira) · [GitHub](https://github.com/pedromoreira427)
+
+## 📄 Licença
+
+Código sob licença [MIT](LICENSE).
